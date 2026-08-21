@@ -64,4 +64,4 @@ This project was specifically tuned to meet stringent performance criteria:
 
 ## 📝 License
 
-This project was built for the Digital Heroes Internship Qualification Task. All rights reserved.
+This project was built for the InAmigos Foundation Internship. All rights reserved.
